@@ -10,4 +10,4 @@
 |- 24.33 DASH | Salaries with taxes; 44.5 working hours; 35 €/hour | [🔗](https://explorer.dash.org/tx/207efc4324fa0ed5e5467393e59c29dea22010f08c7efb33f673868955bd31df) |
 |- 3.47 DASH | Payments to subcontractors | [🔗](https://explorer.dash.org/tx/2c2fba85e102348a22686d2853520188d68dbffaf7e1737badb3c6f25abb5b5b)[🔗](https://explorer.bitcoin.com/bch/tx/032d5105baa5f4a512506af17ddc535f03c42af8bd802b327330a7d6daefee33) |
 
-**Sum: 58.55 Dash**
+**Dash left: 58.55**
