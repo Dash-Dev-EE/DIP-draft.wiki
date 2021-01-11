@@ -1,5 +1,5 @@
 ## Development summary
-* All _opcodes_ almost integrated to Dash Core. Exact progress [in this pull request](https://github.com/dashpay/dash/pull/3893).
+* All our _opcodes_ almost integrated to Dash Core. Exact progress [in this pull request](https://github.com/dashpay/dash/pull/3893).
 
 ## Accounting summary
 |Sum|Description|Blockchain link
